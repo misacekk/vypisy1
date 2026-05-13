@@ -64,3 +64,23 @@ public class Main {
         }
     }
 }
+
+//Příklad 1
+//Filmová databáze – čtení XML
+//Zadání
+//Dostanete hotový soubor filmy.xml obsahující databázi pěti filmů. Pomocí DOM parseru soubor
+//načtěte a splňte následující úkoly.
+//
+//Úkoly
+//1. Výpis filmů: Načtěte soubor filmy.xml
+//pomocí DOM parseru a vypište všechny filmy na konzoli ve formátu:
+//Název: Forrest Gump | Režisér: Robert Zemeckis | Rok: 1994 | Hodnocení: 8.8
+//2. Filtrování: Z načtených dat vypište pouze filmy s hodnocením větším než 8.5. Každý film
+//vypište na nový řádek.
+//3. Nejstarší film: Projděte všechny filmy a najděte ten s nejstarším rokem vydání. Vypište
+//jeho název a rok.
+//
+//Požadavky
+//• Ošetřete výjimky při otevírání a parsování souboru (FileNotFoundException, SAXException
+//apod.).
+//• Při nenalezení souboru vypište srozumitelnou chybovou hlášku a program ukončete.
